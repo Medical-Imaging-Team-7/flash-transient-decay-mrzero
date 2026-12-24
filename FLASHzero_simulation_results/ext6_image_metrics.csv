@@ -1,0 +1,19 @@
+setting,Sequence,image mag NRMSE,image phase RMSE (deg)
+"nominal B1, thr 1e-5",Psi=117,0.01579125,5.62642
+"nominal B1, thr 1e-5",Psi=84,0.012303588,3.502873
+"nominal B1, thr 1e-5",Psi=50,0.012306379,3.5285385
+"nominal B1, thr 1e-5",Task 1,0.013079785,5.171837
+"nominal B1, thr 1e-5",Task 2,0.009901851,1.9851694
+"nominal B1, thr 1e-5",Task 3,0.007646534,1.5393062
+B1 scale 0.60 (median rB1 ~0.59),Psi=117,0.01066737,5.1614313
+B1 scale 0.60 (median rB1 ~0.59),Psi=84,0.0078098266,2.162963
+B1 scale 0.60 (median rB1 ~0.59),Psi=50,0.007846322,4.366249
+B1 scale 0.60 (median rB1 ~0.59),Task 1,0.01152653,6.2637215
+B1 scale 0.60 (median rB1 ~0.59),Task 2,0.0065990994,1.9749818
+B1 scale 0.60 (median rB1 ~0.59),Task 3,0.005195416,3.108108
+B1 scale 0.92 (median rB1 ~0.91),Psi=117,0.019233668,5.9101954
+B1 scale 0.92 (median rB1 ~0.91),Psi=84,0.015880194,3.652682
+B1 scale 0.92 (median rB1 ~0.91),Psi=50,0.015573657,3.9972625
+B1 scale 0.92 (median rB1 ~0.91),Task 1,0.015985865,5.4630866
+B1 scale 0.92 (median rB1 ~0.91),Task 2,0.012884771,2.3563824
+B1 scale 0.92 (median rB1 ~0.91),Task 3,0.01083477,2.3229134

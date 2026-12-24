@@ -1,0 +1,7 @@
+setting,task,within_2x_of_paper_file,beats_Psi117,reproduced
+brain,Task 1,False,True,False
+brain,Task 2,False,True,False
+brain,Task 3,False,True,False
+tube,Task 1,True,True,True
+tube,Task 2,True,True,True
+tube,Task 3,True,True,True
